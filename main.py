@@ -5,7 +5,9 @@ seasoning in chili crisp: the hot, crackling oil wakes up the spices,
 and a splash of the starchy cooking water emulsifies everything into a
 glossy sauce that clings to each strand instead of pooling as thin broth.
 That one cheap, practical technique gives fiery heat, deep garlic aroma,
-crunchy chili flakes and a slick, restaurant-style coating.
+crunchy chili flakes and a slick, restaurant-style coating. It needs no
+extra cooking: the noodles' own heat blooms the chili crisp, and their
+starchy water does the emulsifying a chef would do in the pan.
 """
 
 import os
